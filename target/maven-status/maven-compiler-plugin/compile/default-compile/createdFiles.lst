@@ -1,0 +1,7 @@
+com/axiomchess/core/Bitboards.class
+com/axiomchess/cli/Main.class
+com/axiomchess/core/Board.class
+com/axiomchess/core/MoveGen.class
+com/axiomchess/engine/Eval.class
+com/axiomchess/engine/Search.class
+com/axiomchess/core/Move.class

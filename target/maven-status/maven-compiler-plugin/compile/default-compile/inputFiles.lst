@@ -1,0 +1,7 @@
+/Users/romanstikhin/Downloads/axiomchess/src/main/java/com/axiomchess/cli/Main.java
+/Users/romanstikhin/Downloads/axiomchess/src/main/java/com/axiomchess/core/Bitboards.java
+/Users/romanstikhin/Downloads/axiomchess/src/main/java/com/axiomchess/core/Board.java
+/Users/romanstikhin/Downloads/axiomchess/src/main/java/com/axiomchess/core/Move.java
+/Users/romanstikhin/Downloads/axiomchess/src/main/java/com/axiomchess/core/MoveGen.java
+/Users/romanstikhin/Downloads/axiomchess/src/main/java/com/axiomchess/engine/Eval.java
+/Users/romanstikhin/Downloads/axiomchess/src/main/java/com/axiomchess/engine/Search.java
